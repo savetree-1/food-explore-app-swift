@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="CuisineCollectionsViewCell" customModule="Restaurant_App" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="423" height="144"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="423" height="144"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="ExB-lO-cGQ">
+                        <rect key="frame" x="0.0" y="0.0" width="423" height="144"/>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hjU-tB-aBQ">
+                        <rect key="frame" x="0.0" y="108" width="423" height="36"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.39962037852112675" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="ExB-lO-cGQ" secondAttribute="bottom" id="0tN-hk-sh2"/>
+                <constraint firstAttribute="trailing" secondItem="hjU-tB-aBQ" secondAttribute="trailing" id="Bll-ba-e6a"/>
+                <constraint firstItem="hjU-tB-aBQ" firstAttribute="height" secondItem="ExB-lO-cGQ" secondAttribute="height" multiplier="0.25" id="Cqt-es-eYH"/>
+                <constraint firstItem="ExB-lO-cGQ" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="JO0-Jb-pqm"/>
+                <constraint firstAttribute="trailing" secondItem="ExB-lO-cGQ" secondAttribute="trailing" id="K8G-K6-bw6"/>
+                <constraint firstAttribute="bottom" secondItem="hjU-tB-aBQ" secondAttribute="bottom" id="m8d-NA-GDS"/>
+                <constraint firstItem="hjU-tB-aBQ" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="p52-nB-c2D"/>
+                <constraint firstItem="ExB-lO-cGQ" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="z97-xw-wXV"/>
+            </constraints>
+            <size key="customSize" width="423" height="144"/>
+            <connections>
+                <outlet property="cuisineLabel" destination="hjU-tB-aBQ" id="SPG-5v-VDT"/>
+                <outlet property="imageView" destination="ExB-lO-cGQ" id="GDK-Lu-wma"/>
+            </connections>
+            <point key="canvasLocation" x="-458.77862595419845" y="190.84507042253523"/>
+        </collectionViewCell>
+    </objects>
+</document>
